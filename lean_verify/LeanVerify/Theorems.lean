@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms party_reentrancy_blocked
+#print axioms party_underpaid_rejected
+#print axioms party_zero_owner_rejected
+#print axioms party_mint_preserves_cap
+#print axioms party_mint_conserves_supply_diff
+end LeanVerify
